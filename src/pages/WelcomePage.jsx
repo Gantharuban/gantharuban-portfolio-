@@ -3,6 +3,7 @@ import gsap from 'gsap';
 import { useRouter } from '../router/Router';
 import { personalInfo } from '../data/portfolioData';
 import HeroCharacter from '../components/HeroCharacter';
+import ImmersiveHeroScene from '../components/ImmersiveHeroScene';
 
 export default function WelcomePage() {
   const { navigate } = useRouter();
@@ -220,6 +221,7 @@ export default function WelcomePage() {
 
       {/* Pure Deep Obsidian Ground (#100e0d, Zero Yellow/White Atmospheric Haze) */}
       <div className="welcome-bg-mesh" aria-hidden="true" />
+      <ImmersiveHeroScene />
       <div className="stage-architectural-grid" aria-hidden="true">
         <span className="stage-horizon-rule rule-top" />
         <span className="stage-horizon-rule rule-bottom" />
